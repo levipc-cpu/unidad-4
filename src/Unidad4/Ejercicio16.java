@@ -3,6 +3,7 @@ package Unidad4;
 import java.util.Scanner;
 
 public class Ejercicio16 {
+	static Scanner entrada = new Scanner (System.in);
 	public static void main(String[] args) {
 	
 
@@ -15,6 +16,8 @@ public class Ejercicio16 {
 	            "Lionel Messi", "Pelé", "Cristiano Ronaldo", "Diego Maradona", 
 	            "Johan Cruyff", "Ronaldo Nazário", "Zinedine Zidane", "Franz Beckenbauer"
 	        };
+	
+		
 		return nombres;
 	}
 
